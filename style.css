@@ -1,0 +1,110 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+header, section, footer {
+    border: 2px solid #555;
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+h3 {
+    border-bottom: 2px solid #555;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+/* Arama Alanı */
+.input-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+input {
+    padding: 8px;
+    width: 60%;
+    border: 1px solid #777;
+}
+
+button {
+    padding: 8px 15px;
+    background: #666;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover { background: #444; }
+
+/* Kart Listesi */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+    background: #fff;
+}
+
+.card-img-placeholder {
+    background: #ddd;
+    height: 80px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Detay Paneli */
+#detailArea {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.detail-content {
+    background: white;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    border: 3px solid #333;
+}
+
+.hidden { display: none !important; }
+
+/* Gece Modu */
+body.dark-mode { background-color: #121212; color: #eee; }
+body.dark-mode header, body.dark-mode section, body.dark-mode .card, body.dark-mode .detail-content {
+    background-color: #1e1e1e;
+    border-color: #555;
+}
+body.dark-mode input { background: #333; color: white; }
+
+#themeBtn {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    z-index: 3000;
+}

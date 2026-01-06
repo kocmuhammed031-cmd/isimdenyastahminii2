@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaş Tahmini Uygulaması</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Uygulama Başlığı</h1>
+        <p>API'den veri çeken tek sayfa uygulaması</p>
+    </header>
+
+    <section id="search-area">
+        <div class="search-container">
+            <h3>ARAMA / FİLTRE</h3>
+            <div class="input-group">
+                <input type="text" id="nameInput" placeholder="Arama...">
+                <button id="searchBtn">Ara / Listele</button>
+            </div>
+            <p id="status"></p>
+        </div>
+    </section>
+
+    <main>
+        <section id="list-section">
+            <h3>KART LİSTESİ</h3>
+            <div id="cardContainer" class="card-grid">
+                </div>
+        </section>
+
+        <section id="detailArea" class="hidden">
+            <div class="detail-content">
+                <h3>KART DETAY BAŞLIĞI</h3>
+                <div class="detail-card">
+                    <div class="detail-info" id="detailBody">
+                        </div>
+                    <button id="closeDetail">Geri / Kapat</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h3>HAKKIMIZDA</h3>
+            <p>Bu proje, Agify API kullanarak isimlerden yaş tahmini yapan modern bir web arayüzü çalışmasıdır.</p>
+        </section>
+    </main>
+
+    <footer>
+        <section class="contact-section">
+            <h3>İLETİŞİM</h3>
+            <p>E-Posta: 2505903024@ogrenci.karabuk.edu.tr</p>
+            
+        </section>
+        <div class="copyright">
+            © 2025 - Tüm hakları saklıdır
+        </div>
+    </footer>
+
+    <button id="themeBtn" title="Temayı Değiştir">🌙</button>
+
+    <script src="java.js"></script>
+</body>
+</html>
